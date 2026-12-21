@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Careers - QEVRITHON TECHNOLOGIES</title>
+        <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="manifest" href="site.webmanifest">
+    <meta name="description" content="Join QEVRITHON TECHNOLOGIES - We're hiring AI engineers, software developers, digital marketers, creative designers, and media producers. Build the future with us.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-blue: #00BFFF;
+            --cyan: #00FFFF;
+            --silver: #C0C0C0;
+            --navy: #000033;
+            --white: #FFFFFF;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, var(--navy) 0%, #111 100%);
+            color: var(--white);
+            line-height: 1.6;
+        }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 2rem; }
+        header {
+            position: fixed;
+            top: 0; left: 0; right: 0;
+            background: rgba(0,0,0,0.5);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            padding: 1rem 0;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+        nav { display: flex; justify-content: space-between; align-items: center; }
+        .logo { display: flex; align-items: center; gap: 0.5rem; text-decoration: none; }
+        .logo-symbol {
+            width: 40px; height: 40px;
+            background: linear-gradient(135deg, var(--primary-blue), var(--cyan));
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            color: var(--navy);
+        }
+        .logo-text { font-weight: 700; font-size: 1.25rem; }
+        .logo-text span { color: var(--cyan); }
+        .nav-links { display: flex; gap: 2rem; }
+        .nav-links a { color: var(--white); text-decoration: none; transition: color 0.3s; }
+        .nav-links a:hover { color: var(--primary-blue); }
+        .btn {
+            display: inline-block;
+            padding: 0.75rem 1.5rem;
+            background: linear-gradient(135deg, var(--primary-blue), var(--cyan));
+            color: var(--navy);
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: 600;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .btn:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(0,191,255,0.3); }
+        .page-header { padding: 120px 0 4rem; text-align: center; }
+        .page-title { font-size: 3rem; margin-bottom: 1rem; color: var(--white); }
+        .page-subtitle { color: var(--silver); font-size: 1.3rem; }
+        .section { padding: 6rem 0; }
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        .value-card {
+            background: rgba(255,255,255,0.05);
+            border-radius: 16px;
+            padding: 2rem;
+            text-align: center;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        .value-icon {
+            width: 80px; height: 80px;
+            background: linear-gradient(135deg, var(--primary-blue), var(--cyan));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: var(--navy);
+            margin: 0 auto 1rem;
+        }
+        .value-card h3 { color: var(--white); margin-bottom: 0.5rem; }
+        .value-card p { color: var(--silver); }
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        .benefit-card {
+            background: linear-gradient(135deg, rgba(0,191,255,0.1), rgba(0,255,255,0.1));
+            border: 1px solid rgba(0,191,255,0.3);
+            border-radius: 16px;
+            padding: 2rem;
+        }
+        .benefit-card h4 { color: var(--cyan); margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+        .benefit-card ul { list-style: none; }
+        .benefit-card li { padding-left: 1.5rem; margin-bottom: 0.5rem; position: relative; color: var(--silver); }
+        .benefit-card li::before { content: "✓"; position: absolute; left: 0; color: var(--primary-blue); }
+        .open-roles {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        .role-card {
+            background: rgba(255,255,255,0.05);
+            border-radius: 16px;
+            padding: 2rem;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        .role-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 1rem;
+        }
+        .role-title { color: var(--white); font-size: 1.25rem; }
+        .role-type {
+            background: rgba(0,191,255,0.2);
+            color: var(--primary-blue);
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 500;
+        }
+        .role-card p { color: var(--silver); margin-bottom: 1rem; }
+        .role-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.5rem; }
+        .role-tag {
+            background: rgba(255,255,255,0.1);
+            color: var(--silver);
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+        }
+        .apply-btn {
+            display: inline-block;
+            padding: 0.5rem 1.25rem;
+            background: transparent;
+            border: 2px solid var(--primary-blue);
+            color: var(--primary-blue);
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+        .apply-btn:hover { background: var(--primary-blue); color: var(--navy); }
+        .cta-section {
+            background: linear-gradient(135deg, rgba(0,191,255,0.1), rgba(0,255,255,0.1));
+            border: 1px solid rgba(0,191,255,0.3);
+            border-radius: 16px;
+            padding: 4rem 2rem;
+            text-align: center;
+            margin-top: 4rem;
+        }
+        .cta-section h2 { font-size: 2rem; margin-bottom: 1rem; }
+        .cta-section p { color: var(--silver); margin-bottom: 2rem; max-width: 600px; margin-left: auto; margin-right: auto; }
+        footer { background: var(--navy); padding: 3rem 0 1.5rem; text-align: center; }
+        .copyright { color: var(--silver); font-size: 0.9rem; }
+    </style>
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-QEVRITHON1"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-QEVRITHON1');
+    </script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">
+                    <div class="logo-symbol">Q</div>
+                    <span class="logo-text">QEV<span style="color: var(--cyan);">RITHON</span> TECH</span>
+                </a>
+                <div class="nav-links">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="services.html">Services</a>
+                    <a href="careers.html" style="color: var(--primary-blue);">Careers</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Build the Future with Us</h1>
+            <p class="page-subtitle">Join a team that's redefining what's possible with AI, technology, and creativity</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Values</h2>
+                <p>The principles that guide everything we do</p>
+            </div>
+            <div class="values-grid">
+                <div class="value-card">
+                    <div class="value-icon"><i class="fas fa-lightbulb"></i></div>
+                    <h3>Innovation First</h3>
+                    <p>We constantly push boundaries, experiment with new technologies, and challenge the status quo.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon"><i class="fas fa-users"></i></div>
+                    <h3>Collaborative Excellence</h3>
+                    <p>We win as a team. Open communication, mutual respect, and shared success define our culture.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon"><i class="fas fa-chart-line"></i></div>
+                    <h3>Continuous Growth</h3>
+                    <p>Learning never stops. We invest in your development with training, conferences, and mentorship.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon"><i class="fas fa-heart"></i></div>
+                    <h3>Client Obsession</h3>
+                    <p>Our success is measured by our clients' success. We go above and beyond to deliver value.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon"><i class="fas fa-globe"></i></div>
+                    <h3>Global Impact</h3>
+                    <p>We build solutions that serve businesses worldwide, creating opportunities across borders.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon"><i class="fas fa-balance-scale"></i></div>
+                    <h3>Integrity Always</h3>
+                    <p>We do the right thing, even when no one's watching. Transparency and ethics are non-negotiable.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="background: rgba(255,255,255,0.02);">
+        <div class="container">
+            <div class="section-title">
+                <h2>Why QEVRITHON?</h2>
+                <p>More than a job—it's a platform for your best work</p>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <h4><i class="fas fa-laptop-code"></i> Cutting-Edge Tech</h4>
+                    <ul>
+                        <li>Work with latest AI/ML frameworks</li>
+                        <li>Modern cloud infrastructure (AWS/Azure/GCP)</li>
+                        <li>Greenfield projects and legacy modernization</li>
+                        <li>Open-source contribution time</li>
+                    </ul>
+                </div>
+                <div class="benefit-card">
+                    <h4><i class="fas fa-chart-bar"></i> Career Growth</h4>
+                    <ul>
+                        <li>Clear progression paths (IC & management)</li>
+                        <li>Annual learning budget ($2,000+)</li>
+                        <li>Conference speaking opportunities</li>
+                        <li>Mentorship from industry experts</li>
+                    </ul>
+                </div>
+                <div class="benefit-card">
+                    <h4><i class="fas fa-home"></i> Flexible Work</h4>
+                    <ul>
+                        <li>Remote-first with global team</li>
+                        <li>Flexible hours across time zones</li>
+                        <li>Optional co-working spaces</li>
+                        <li>Annual team retreats</li>
+                    </ul>
+                </div>
+                <div class="benefit-card">
+                    <h4><i class="fas fa-gem"></i> Competitive Compensation</h4>
+                    <ul>
+                        <li>Top-quartile salaries for role/location</li>
+                        <li>Performance bonuses (up to 15%)</li>
+                        <li>Profit sharing (Year 2+)</li>
+                        <li>Equity for early team members</li>
+                    </ul>
+                </div>
+                <div class="benefit-card">
+                    <h4><i class="fas fa-heartbeat"></i> Wellness & Balance</h4>
+                    <ul>
+                        <li>Comprehensive health insurance</li>
+                        <li>Mental health support program</li>
+                        <li>Generous PTO and holidays</li>
+                        <li>Parental leave support</li>
+                    </ul>
+                </div>
+                <div class="benefit-card">
+                    <h4><i class="fas fa-seedling"></i> Ownership Culture</h4>
+                    <ul>
+                        <li>Autonomy in how you work</li>
+                        <li>Direct client interaction</li>
+                        <li>Input on technical decisions</li>
+                        <li>Entrepreneurial mindset encouraged</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Open Positions</h2>
+                <p>We're always looking for exceptional talent across all disciplines</p>
+            </div>
+            <div class="open-roles">
+                <div class="role-card">
+                    <div class="role-header">
+                        <h3 class="role-title">Senior AI/ML Engineer</h3>
+                        <span class="role-type">Full-Time</span>
+                    </div>
+                    <p>Build production AI agents, orchestration systems, and ML pipelines for global clients.</p>
+                    <div class="role-tags">
+                        <span class="role-tag">Python</span>
+                        <span class="role-tag">LangChain</span>
+                        <span class="role-tag">LLMs</span>
+                        <span class="role-tag">MLOps</span>
+                        <span class="role-tag">Kubernetes</span>
+                    </div>
+                    <a href="mailto:careers@qevrithon.com?subject=Application" class="apply-btn">Apply Now</a>
+                </div>
+
+                <div class="role-card">
+                    <div class="role-header">
+                        <h3 class="role-title">Full-Stack Developer</h3>
+                        <span class="role-type">Full-Time</span>
+                    </div>
+                    <p>Develop custom web and mobile applications using React, Node.js, and modern cloud architectures.</p>
+                    <div class="role-tags">
+                        <span class="role-tag">React</span>
+                        <span class="role-tag">Node.js</span>
+                        <span class="role-tag">TypeScript</span>
+                        <span class="role-tag">PostgreSQL</span>
+                        <span class="role-tag">AWS</span>
+                    </div>
+                    <a href="mailto:careers@qevrithon.com?subject=Application" class="apply-btn">Apply Now</a>
+                </div>
+
+                <div class="role-card">
+                    <div class="role-header">
+                        <h3 class="role-title">SAP ABAP Consultant</h3>
+                        <span class="role-type">Full-Time</span>
+                    </div>
+                    <p>Lead SAP S/4HANA implementations, custom ABAP development, and Fiori app creation.</p>
+                    <div class="role-tags">
+                        <span class="role-tag">ABAP</span>
+                        <span class="role-tag">S/4HANA</span>
+                        <span class="role-tag">Fiori</span>
+                        <span class="role-tag">OData</span>
+                        <span class="role-tag">SAP BTP</span>
+                    </div>
+                    <a href="mailto:careers@qevrithon.com?subject=Application" class="apply-btn">Apply Now</a>
+                </div>
+
+                <div class="role-card">
+                    <div class="role-header">
+                        <h3 class="role-title">Digital Marketing Strategist</h3>
+                        <span class="role-type">Full-Time</span>
+                    </div>
+                    <p>Design and execute growth strategies across SEO, social media, paid ads, and automation.</p>
+                    <div class="role-tags">
+                        <span class="role-tag">SEO</span>
+                        <span class="role-tag">Social Media</span>
+                        <span class="role-tag">Automation</span>
+                        <span class="role-tag">Analytics</span>
+                        <span class="role-tag">Content</span>
+                    </div>
+                    <a href="mailto:careers@qevrithon.com?subject=Application" class="apply-btn">Apply Now</a>
+                </div>
+
+                <div class="role-card">
+                    <div class="role-header">
+                        <h3 class="role-title">Video Producer/Editor</h3>
+                        <span class="role-type">Full-Time</span>
+                    </div>
+                    <p>Create compelling video content for YouTube, social media, and corporate clients.</p>
+                    <div class="role-tags">
+                        <span class="role-tag">Premiere Pro</span>
+                        <span class="role-tag">After Effects</span>
+                        <span class="role-tag">DaVinci</span>
+                        <span class="role-tag">Cinematography</span>
+                        <span class="role-tag">Motion Graphics</span>
+                    </div>
+                    <a href="mailto:careers@qevrithon.com?subject=Application" class="apply-btn">Apply Now</a>
+                </div>
+
+                <div class="role-card">
+                    <div class="role-header">
+                        <h3 class="role-title">Creative Designer</h3>
+                        <span class="role-type">Full-Time</span>
+                    </div>
+                    <p>Design brand identities, marketing materials, UI/UX, and digital assets for global clients.</p>
+                    <div class="role-tags">
+                        <span class="role-tag">Figma</span>
+                        <span class="role-tag">Adobe Creative</span>
+                        <span class="role-tag">Branding</span>
+                        <span class="role-tag">UI/UX</span>
+                        <span class="role-tag">Illustration</span>
+                    </div>
+                    <a href="mailto:careers@qevrithon.com?subject=Application" class="apply-btn">Apply Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="cta-section">
+                <h2>Don't See Your Perfect Role?</h2>
+                <p>We're always open to hearing from exceptional people who share our vision. Send us your portfolio and tell us why you'd be a great fit.</p>
+                <a href="mailto:careers@qevrithon.com" class="btn">General Application</a>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="container">
+            <div class="footer-logo" style="font-weight:700; font-size:1.25rem; margin-bottom:1rem;">QEV<span style="color: var(--cyan);">RITHON</span> TECHNOLOGIES</div>
+            <p style="color: var(--silver); margin-bottom:0.5rem;">Imagine. Innovate. Inspire.</p>
+            <p style="color: var(--silver); margin-bottom:1.5rem;">One Vision. Multiple Industries. Infinite Possibilities.</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="services.html">Services</a>
+                <a href="portfolio.html">Portfolio</a>
+                <a href="careers.html">Careers</a>
+                <a href="contact.html">Contact</a>
+            </div>
+                        <div class="footer-social" style="margin-top: 1.5rem; display: flex; gap: 1rem; justify-content: center;">
+                <a href="https://linkedin.com/company/qevrithontechnologies" target="_blank" rel="noopener" aria-label="LinkedIn" style="color: var(--silver); font-size: 1.25rem; transition: color 0.2s;"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://youtube.com/@qevrithontechnologies" target="_blank" rel="noopener" aria-label="YouTube" style="color: var(--silver); font-size: 1.25rem; transition: color 0.2s;"><i class="fab fa-youtube"></i></a>
+                <a href="https://instagram.com/qevrithontechnologies" target="_blank" rel="noopener" aria-label="Instagram" style="color: var(--silver); font-size: 1.25rem; transition: color 0.2s;"><i class="fab fa-instagram"></i></a>
+                <a href="https://x.com/qevrithontech" target="_blank" rel="noopener" aria-label="Twitter" style="color: var(--silver); font-size: 1.25rem; transition: color 0.2s;"><i class="fab fa-x-twitter"></i></a>
+                <a href="https://threads.net/@qevrithontechnologies" target="_blank" rel="noopener" aria-label="Threads" style="color: var(--silver); font-size: 1.25rem; transition: color 0.2s;"><i class="fab fa-threads"></i></a>
+                <a href="https://pinterest.com/qevrithontechnologies" target="_blank" rel="noopener" aria-label="Pinterest" style="color: var(--silver); font-size: 1.25rem; transition: color 0.2s;"><i class="fab fa-pinterest"></i></a>
+            </div>
+            <p class="copyright">&copy; 2026 QEVRITHON TECHNOLOGIES. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

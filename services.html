@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services - QEVRITHON TECHNOLOGIES</title>
+        <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="manifest" href="site.webmanifest">
+    <meta name="description" content="Comprehensive services from QEVRITHON TECHNOLOGIES - AI Solutions, Software Development, Digital Marketing, Media Production, Creative Services, and Business Consulting.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-blue: #00BFFF;
+            --cyan: #00FFFF;
+            --silver: #C0C0C0;
+            --navy: #000033;
+            --light-bg: #0A0A1A;
+            --white: #FFFFFF;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, var(--navy) 0%, #111 100%);
+            color: var(--white);
+            line-height: 1.6;
+        }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 2rem; }
+        header {
+            position: fixed;
+            top: 0; left: 0; right: 0;
+            background: rgba(0,0,0,0.5);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            padding: 1rem 0;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+        nav { display: flex; justify-content: space-between; align-items: center; }
+        .logo { display: flex; align-items: center; gap: 0.5rem; text-decoration: none; }
+        .logo-symbol {
+            width: 40px; height: 40px;
+            background: linear-gradient(135deg, var(--primary-blue), var(--cyan));
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            color: var(--navy);
+        }
+        .logo-text { font-weight: 700; font-size: 1.25rem; }
+        .logo-text span { color: var(--cyan); }
+        .nav-links { display: flex; gap: 2rem; }
+        .nav-links a { color: var(--white); text-decoration: none; transition: color 0.3s; }
+        .nav-links a:hover { color: var(--primary-blue); }
+        .page-header { padding: 120px 0 4rem; text-align: center; }
+        .page-title { font-size: 3rem; margin-bottom: 1rem; color: var(--white); }
+        .page-subtitle { color: var(--silver); font-size: 1.3rem; }
+        .services-section { padding: 6rem 0; }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        .service-card {
+            background: rgba(255,255,255,0.05);
+            border-radius: 16px;
+            padding: 2rem;
+            border: 1px solid rgba(255,255,255,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        }
+        .service-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        .service-card h3 {
+            color: var(--primary-blue);
+            margin-bottom: 1rem;
+            font-size: 1.25rem;
+        }
+        .service-card ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        .service-card li {
+            padding-left: 1.5rem;
+            margin-bottom: 0.5rem;
+            position: relative;
+        }
+        .service-card li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: var(--cyan);
+        }
+        .cta-section {
+            background: linear-gradient(135deg, var(--navy), #111);
+            padding: 6rem 0;
+            text-align: center;
+        }
+        .cta-content h2 { font-size: 2.5rem; margin-bottom: 1rem; color: var(--white); }
+        .cta-content p { color: var(--silver); margin-bottom: 2rem; font-size: 1.2rem; }
+        footer {
+            background: var(--navy);
+            padding: 3rem 0 1.5rem;
+            text-align: center;
+        }
+        .copyright { color: var(--silver); font-size: 0.9rem; }
+    </style>
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-QEVRITHON1"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-QEVRITHON1');
+    </script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">
+                    <div class="logo-symbol">Q</div>
+                    <span class="logo-text">QEV<span style="color: var(--cyan);">RITHON</span> TECH</span>
+                </a>
+                <div class="nav-links">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="services.html" style="color: var(--primary-blue);">Services</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Our Services</h1>
+            <p class="page-subtitle">Transform your business with our comprehensive technology solutions</p>
+        </div>
+    </section>
+
+    <section class="services-section">
+        <div class="container">
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon" style="color: var(--primary-blue);">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>AI & Automation Solutions</h3>
+                    <p>Intelligent technology that learns, adapts, and drives results</p>
+                    <ul>
+                        <li>AI Agent Development & Customization</li>
+                        <li>AI Orchestration & Workflow Automation</li>
+                        <li>Multi-Application Integration</li>
+                        <li>Real-Time Business Process Automation</li>
+                        <li>Intelligent Data Analysis & Insights</li>
+                        <li>AI Integration & Consulting Services</li>
+                                                <li style="list-style:none; margin-top:0.75rem;"><a href="ai-automation.html" style="color: var(--primary-blue); font-weight:600; text-decoration:none;">Explore AI & Automation Solutions →</a></li>
+                        </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon" style="color: var(--cyan);">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Technology Development</h3>
+                    <p>Custom software solutions built for your specific needs</p>
+                    <ul>
+                        <li>Full-Stack Web Application Development</li>
+                        <li>Mobile App Development (iOS & Android)</li>
+                        <li>SAP ABAP & Workflow Solutions</li>
+                        <li>Cloud Infrastructure & DevOps</li>
+                        <li>API Development & Integration</li>
+                        <li>Technical Support & Maintenance</li>
+                                                <li style="list-style:none; margin-top:0.75rem;"><a href="technology.html" style="color: var(--primary-blue); font-weight:600; text-decoration:none;">Explore Technology Development →</a></li>
+                        </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon" style="color: #FF6B35;">
+                        <i class="fas fa-bullhorn"></i>
+                    </div>
+                    <h3>Digital Marketing</h3>
+                    <p>Grow your audience and convert leads to customers</p>
+                    <ul>
+                        <li>SEO & Content Marketing Strategy</li>
+                        <li>Social Media Management & Automation</li>
+                        <li>YouTube Channel Growth & Automation</li>
+                        <li>Instagram Automation & Engagement</li>
+                        <li>Digital Advertising Campaigns</li>
+                        <li>Data-Driven Marketing Analytics</li>
+                                                <li style="list-style:none; margin-top:0.75rem;"><a href="digital.html" style="color: var(--primary-blue); font-weight:600; text-decoration:none;">Explore Digital Marketing →</a></li>
+                        </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon" style="color: var(--silver);">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>Media & Content Production</h3>
+                    <p>Engage your audience with professional quality content</p>
+                    <ul>
+                        <li>YouTube Video Production & Editing</li>
+                        <li>Professional Video Editing & Post-Production</li>
+                        <li>Brand Storytelling & Content Strategy</li>
+                        <li>Content Publishing & Distribution</li>
+                        <li>Media Management & Operations</li>
+                        <li>Creative Direction & Cinematography</li>
+                                                <li style="list-style:none; margin-top:0.75rem;"><a href="media-creative.html" style="color: var(--primary-blue); font-weight:600; text-decoration:none;">Explore Media & Content Production →</a></li>
+                        </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Transform Your Business?</h2>
+                <p>Let's discuss how QEVRITHON TECHNOLOGIES can help you imagine, innovate, and inspire your way to success.</p>
+                <a href="contact.html" class="btn">Start Your Project</a>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="container">
+            <div class="footer-logo" style="font-weight:700; font-size:1.25rem; margin-bottom:1rem;">QEV<span style="color: var(--cyan);">RITHON</span> TECHNOLOGIES</div>
+            <p style="color: var(--silver); margin-bottom:0.5rem;">Imagine. Innovate. Inspire.</p>
+            <p style="color: var(--silver); margin-bottom:1.5rem;">One Vision. Multiple Industries. Infinite Possibilities.</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="services.html">Services</a>
+                <a href="portfolio.html">Portfolio</a>
+                <a href="careers.html">Careers</a>
+                <a href="contact.html">Contact</a>
+            </div>
+                        <div class="footer-social" style="margin-top: 1.5rem; display: flex; gap: 1rem; justify-content: center;">
+                <a href="https://linkedin.com/company/qevrithontechnologies" target="_blank" rel="noopener" aria-label="LinkedIn" style="color: var(--silver); font-size: 1.25rem; transition: color 0.2s;"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://youtube.com/@qevrithontechnologies" target="_blank" rel="noopener" aria-label="YouTube" style="color: var(--silver); font-size: 1.25rem; transition: color 0.2s;"><i class="fab fa-youtube"></i></a>
+                <a href="https://instagram.com/qevrithontechnologies" target="_blank" rel="noopener" aria-label="Instagram" style="color: var(--silver); font-size: 1.25rem; transition: color 0.2s;"><i class="fab fa-instagram"></i></a>
+                <a href="https://x.com/qevrithontech" target="_blank" rel="noopener" aria-label="Twitter" style="color: var(--silver); font-size: 1.25rem; transition: color 0.2s;"><i class="fab fa-x-twitter"></i></a>
+                <a href="https://threads.net/@qevrithontechnologies" target="_blank" rel="noopener" aria-label="Threads" style="color: var(--silver); font-size: 1.25rem; transition: color 0.2s;"><i class="fab fa-threads"></i></a>
+                <a href="https://pinterest.com/qevrithontechnologies" target="_blank" rel="noopener" aria-label="Pinterest" style="color: var(--silver); font-size: 1.25rem; transition: color 0.2s;"><i class="fab fa-pinterest"></i></a>
+            </div>
+            <p class="copyright">&copy; 2026 QEVRITHON TECHNOLOGIES. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

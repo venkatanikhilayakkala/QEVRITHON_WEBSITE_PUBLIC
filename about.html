@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - QEVRITHON TECHNOLOGIES</title>
+        <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="manifest" href="site.webmanifest">
+    <meta name="description" content="Learn about QEVRITHON TECHNOLOGIES - our mission, vision, and the founder leading the innovation in AI, technology, digital services, media, and creative solutions.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-blue: #00BFFF;
+            --cyan: #00FFFF;
+            --silver: #C0C0C0;
+            --navy: #000033;
+            --light-bg: #0A0A1A;
+            --white: #FFFFFF;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, var(--navy) 0%, #111 100%);
+            color: var(--white);
+            line-height: 1.6;
+        }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 2rem; }
+        header {
+            position: fixed;
+            top: 0; left: 0; right: 0;
+            background: rgba(0,0,0,0.5);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            padding: 1rem 0;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+        nav { display: flex; justify-content: space-between; align-items: center; }
+        .logo { display: flex; align-items: center; gap: 0.5rem; text-decoration: none; }
+        .logo-symbol {
+            width: 40px; height: 40px;
+            background: linear-gradient(135deg, var(--primary-blue), var(--cyan));
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            color: var(--navy);
+        }
+        .logo-text { font-weight: 700; font-size: 1.25rem; }
+        .logo-text span { color: var(--cyan); }
+        .nav-links { display: flex; gap: 2rem; }
+        .nav-links a { color: var(--white); text-decoration: none; transition: color 0.3s; }
+        .nav-links a:hover { color: var(--primary-blue); }
+        .btn {
+            display: inline-block;
+            padding: 0.75rem 1.5rem;
+            background: linear-gradient(135deg, var(--primary-blue), var(--cyan));
+            color: var(--navy);
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: 600;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .btn:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(0,191,255,0.3); }
+        .page-header { padding: 120px 0 4rem; text-align: center; }
+        .page-title { font-size: 3rem; margin-bottom: 1rem; color: var(--white); }
+        .page-subtitle { color: var(--silver); font-size: 1.3rem; }
+        .about-content { padding: 6rem 0; background: rgba(255,255,255,0.02); }
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+        .mission-card {
+            background: rgba(255,255,255,0.05);
+            padding: 2rem;
+            border-radius: 16px;
+            border-left: 4px solid var(--primary-blue);
+        }
+        .mission-card h3 { color: var(--primary-blue); margin-bottom: 1rem; }
+        .founder-section { padding: 6rem 0; }
+        .founder-profile {
+            display: grid;
+            grid-template-columns: 300px 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+        .founder-avatar {
+            width: 300px;
+            height: 300px;
+            background: linear-gradient(135deg, var(--primary-blue), var(--cyan));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 8rem;
+            color: var(--navy);
+            font-weight: bold;
+        }
+        .founder-info h2 { font-size: 2.5rem; margin-bottom: 1rem; color: var(--white); }
+        .founder-info p { color: var(--cyan); font-size: 1.2rem; margin-bottom: 1rem; }
+        .founder-bio { color: var(--silver); line-height: 1.8; }
+        footer {
+            background: var(--navy);
+            padding: 3rem 0 1.5rem;
+            text-align: center;
+        }
+        .copyright { color: var(--silver); font-size: 0.9rem; }
+        @media (max-width: 768px) {
+            .about-grid { grid-template-columns: 1fr; }
+            .founder-profile { grid-template-columns: 1fr; text-align: center; }
+            .founder-avatar { width: 200px; height: 200px; font-size: 6rem; }
+        }
+    </style>
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-QEVRITHON1"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-QEVRITHON1');
+    </script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">
+                    <div class="logo-symbol">Q</div>
+                    <span class="logo-text">QEV<span style="color: var(--cyan);">RITHON</span> TECH</span>
+                </a>
+                <div class="nav-links">
+                    <a href="index.html">Home</a>
+                    <a href="services.html">Services</a>
+                    <a href="about.html" style="color: var(--primary-blue);">About</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">About QEVRITHON</h1>
+            <p class="page-subtitle">Building the future of technology, one innovation at a time</p>
+        </div>
+    </section>
+
+    <section class="about-content">
+        <div class="container">
+            <div class="about-grid">
+                <div>
+                    <h2>Our Mission</h2>
+                    <p class="tagline-accent">Imagine. Innovate. Inspire.</p>
+                    <p class="mission-intro">At QEVRITHON TECHNOLOGIES, we envision a world where technology seamlessly integrates with human creativity and business excellence. Our mission is to transform ideas into intelligent solutions through our comprehensive suite of services spanning AI, technology, digital marketing, media production, and creative excellence.</p>
+                    <p>We believe in the power of unified vision. One team. Multiple industries. Infinite possibilities. This philosophy drives our approach to every project, ensuring that our clients receive not just services, but strategic partnerships that elevate their business to new heights.</p>
+                </div>
+                <div class="mission-card">
+                    <h3>Our Vision</h3>
+                    <p>To become the globally recognized leader in innovative technology solutions, empowering businesses worldwide with cutting-edge AI, seamless digital experiences, and creative excellence that inspires transformation across every industry we touch.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="founder-section">
+        <div class="container">
+            <div class="founder-profile">
+                <div class="founder-avatar">VN</div>
+                <div class="founder-info">
+                    <h2>Founded by Yakkala Venkata Nikhila</h2>
+                    <p style="color: var(--cyan); font-size: 1.2rem; margin-bottom: 1rem;">Founder | AI Orchestrator | Technology Professional | Digital Business Innovator</p>
+                    <div class="founder-bio">
+                        <p>Venkata Nikhila is a visionary technology entrepreneur and AI orchestrator with over a decade of experience in software development, artificial intelligence, and digital transformation. The founding philosophy of "Imagine. Innovate. Inspire." guides every aspect of QEVRITHON's approach to client solutions.</p>
+                        <p>With expertise spanning enterprise software, SAP solutions, machine learning implementation, and digital marketing strategy, Nikhila has successfully delivered transformations for startups and Fortune 500 clients across 15+ countries. His passion lies in bridging the gap between cutting-edge technology and practical business outcomes.</p>
+                        <p>Previously leading technology divisions at prominent consulting firms, Nikhila founded QEVRITHON TECHNOLOGIES to provide clients with an all-in-one partner capable of delivering end-to-end digital transformation. His hands-on approach to AI integration and workflow automation has resulted in measurable ROI improvements and operational excellence for every client engagement.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="container">
+            <div class="footer-logo" style="font-weight:700; font-size:1.25rem; margin-bottom:1rem;">QEV<span style="color: var(--cyan);">RITHON</span> TECHNOLOGIES</div>
+            <p style="color: var(--silver); margin-bottom:0.5rem;">Imagine. Innovate. Inspire.</p>
+            <p style="color: var(--silver); margin-bottom:1.5rem;">One Vision. Multiple Industries. Infinite Possibilities.</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="services.html">Services</a>
+                <a href="portfolio.html">Portfolio</a>
+                <a href="careers.html">Careers</a>
+                <a href="contact.html">Contact</a>
+            </div>
+                        <div class="footer-social" style="margin-top: 1.5rem; display: flex; gap: 1rem; justify-content: center;">
+                <a href="https://linkedin.com/company/qevrithontechnologies" target="_blank" rel="noopener" aria-label="LinkedIn" style="color: var(--silver); font-size: 1.25rem; transition: color 0.2s;"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://youtube.com/@qevrithontechnologies" target="_blank" rel="noopener" aria-label="YouTube" style="color: var(--silver); font-size: 1.25rem; transition: color 0.2s;"><i class="fab fa-youtube"></i></a>
+                <a href="https://instagram.com/qevrithontechnologies" target="_blank" rel="noopener" aria-label="Instagram" style="color: var(--silver); font-size: 1.25rem; transition: color 0.2s;"><i class="fab fa-instagram"></i></a>
+                <a href="https://x.com/qevrithontech" target="_blank" rel="noopener" aria-label="Twitter" style="color: var(--silver); font-size: 1.25rem; transition: color 0.2s;"><i class="fab fa-x-twitter"></i></a>
+                <a href="https://threads.net/@qevrithontechnologies" target="_blank" rel="noopener" aria-label="Threads" style="color: var(--silver); font-size: 1.25rem; transition: color 0.2s;"><i class="fab fa-threads"></i></a>
+                <a href="https://pinterest.com/qevrithontechnologies" target="_blank" rel="noopener" aria-label="Pinterest" style="color: var(--silver); font-size: 1.25rem; transition: color 0.2s;"><i class="fab fa-pinterest"></i></a>
+            </div>
+            <p class="copyright">&copy; 2026 QEVRITHON TECHNOLOGIES. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

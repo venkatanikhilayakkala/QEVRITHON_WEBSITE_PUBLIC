@@ -1,0 +1,23 @@
+# QEVRITHON TECHNOLOGIES - robots.txt
+# Generated for production deployment
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://qevrithon.com/sitemap.xml
+
+# Disallow private/admin areas
+Disallow: /admin/
+Disallow: /api/
+Disallow: /private/
+Disallow: /tmp/
+Disallow: /*.json$
+Disallow: /*.xml$
+Disallow: /*.pdf$
+
+# Crawl-delay for respectful crawling
+Crawl-delay: 10
+
+# Host directive
+Host: https://qevrithon.com

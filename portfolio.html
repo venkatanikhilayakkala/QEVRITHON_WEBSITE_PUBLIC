@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio & Projects - QEVRITHON TECHNOLOGIES</title>
+        <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="manifest" href="site.webmanifest">
+    <meta name="description" content="QEVRITHON TECHNOLOGIES Portfolio - Case studies and project demonstrations across AI, technology, digital, media, and creative services.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-blue: #00BFFF;
+            --cyan: #00FFFF;
+            --silver: #C0C0C0;
+            --navy: #000033;
+            --white: #FFFFFF;
+            --orange: #FF6B35;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, var(--navy) 0%, #111 100%);
+            color: var(--white);
+            line-height: 1.6;
+        }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 2rem; }
+        header {
+            position: fixed;
+            top: 0; left: 0; right: 0;
+            background: rgba(0,0,0,0.5);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            padding: 1rem 0;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+        nav { display: flex; justify-content: space-between; align-items: center; }
+        .logo { display: flex; align-items: center; gap: 0.5rem; text-decoration: none; }
+        .logo-symbol {
+            width: 40px; height: 40px;
+            background: linear-gradient(135deg, var(--primary-blue), var(--cyan));
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            color: var(--navy);
+        }
+        .logo-text { font-weight: 700; font-size: 1.25rem; }
+        .logo-text span { color: var(--cyan); }
+        .nav-links { display: flex; gap: 2rem; }
+        .nav-links a { color: var(--white); text-decoration: none; transition: color 0.3s; }
+        .nav-links a:hover { color: var(--primary-blue); }
+        .btn {
+            display: inline-block;
+            padding: 0.75rem 1.5rem;
+            background: linear-gradient(135deg, var(--primary-blue), var(--cyan));
+            color: var(--navy);
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: 600;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .btn:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(0,191,255,0.3); }
+        .page-header { padding: 120px 0 4rem; text-align: center; }
+        .page-title { font-size: 3rem; margin-bottom: 1rem; color: var(--white); }
+        .page-subtitle { color: var(--silver); font-size: 1.3rem; }
+        .section { padding: 6rem 0; }
+        .filter-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 3rem;
+            flex-wrap: wrap;
+        }
+        .filter-btn {
+            padding: 0.5rem 1.5rem;
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,255,255,0.1);
+            color: var(--silver);
+            border-radius: 30px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        .filter-btn.active,
+        .filter-btn:hover {
+            background: linear-gradient(135deg, var(--primary-blue), var(--cyan));
+            color: var(--navy);
+            border-color: transparent;
+        }
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+        .case-study {
+            background: rgba(255,255,255,0.05);
+            border-radius: 16px;
+            overflow: hidden;
+            border: 1px solid rgba(255,255,255,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .case-study:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        }
+        .case-study-image {
+            height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            color: var(--navy);
+        }
+        .case-study-content { padding: 2rem; }
+        .case-study-meta {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 1rem;
+            flex-wrap: wrap;
+        }
+        .meta-tag {
+            background: rgba(0,191,255,0.2);
+            color: var(--primary-blue);
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 500;
+        }
+        .case-study h3 { color: var(--white); margin-bottom: 0.75rem; font-size: 1.25rem; }
+        .case-study p { color: var(--silver); margin-bottom: 1.5rem; }
+        .case-study-results {
+            display: flex;
+            gap: 1.5rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+        .result-item { text-align: left; }
+        .result-value { font-size: 1.5rem; font-weight: 700; color: var(--cyan); }
+        .result-label { font-size: 0.75rem; color: var(--silver); }
+        footer { background: var(--navy); padding: 3rem 0 1.5rem; text-align: center; }
+        .copyright { color: var(--silver); font-size: 0.9rem; }
+    </style>
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-QEVRITHON1"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-QEVRITHON1');
+    </script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">
+                    <div class="logo-symbol">Q</div>
+                    <span class="logo-text">QEV<span style="color: var(--cyan);">RITHON</span> TECH</span>
+                </a>
+                <div class="nav-links">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="services.html">Services</a>
+                    <a href="portfolio.html" style="color: var(--primary-blue);">Portfolio</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Portfolio & Case Studies</h1>
+            <p class="page-subtitle">Real results delivered for clients across industries and continents</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="ai">AI & Automation</button>
+                <button class="filter-btn" data-filter="tech">Software & SAP</button>
+                <button class="filter-btn" data-filter="digital">Digital Marketing</button>
+                <button class="filter-btn" data-filter="media">Media & Creative</button>
+            </div>
+
+            <div class="portfolio-grid">
+                <article class="case-study" data-category="ai">
+                    <div class="case-study-image" style="background: linear-gradient(135deg, var(--primary-blue), var(--cyan));">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div class="case-study-content">
+                        <div class="case-study-meta">
+                            <span class="meta-tag">AI Automation</span>
+                            <span class="meta-tag">FinTech</span>
+                            <span class="meta-tag">Enterprise</span>
+                        </div>
+                        <h3>Intelligent Loan Processing System</h3>
+                        <p>Built a multi-agent AI system that automates 85% of loan application processing for a regional bank, reducing approval time from 3 days to 4 hours.</p>
+                        <div class="case-study-results">
+                            <div class="result-item">
+                                <div class="result-value">85%</div>
+                                <div class="result-label">Automation Rate</div>
+                            </div>
+                            <div class="result-item">
+                                <div class="result-value">92%</div>
+                                <div class="result-label">Accuracy</div>
+                            </div>
+                            <div class="result-item">
+                                <div class="result-value">$2.1M</div>
+                                <div class="result-label">Annual Savings</div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="case-study" data-category="tech">
+                    <div class="case-study-image" style="background: linear-gradient(135deg, var(--cyan), #00FFFF);">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <div class="case-study-content">
+                        <div class="case-study-meta">
+                            <span class="meta-tag">SAP S/4HANA</span>
+                            <span class="meta-tag">Manufacturing</span>
+                            <span class="meta-tag">Global Rollout</span>
+                        </div>
+                        <h3>Global SAP S/4HANA Migration</h3>
+                        <p>Led 18-month migration across 12 countries for a manufacturing conglomerate, including custom ABAP development, Fiori apps, and integration with 15+ legacy systems.</p>
+                        <div class="case-study-results">
+                            <div class="result-item">
+                                <div class="result-value">12</div>
+                                <div class="result-label">Countries</div>
+                            </div>
+                            <div class="result-item">
+                                <div class="result-value">40%</div>
+                                <div class="result-label">Performance Gain</div>
+                            </div>
+                            <div class="result-item">
+                                <div class="result-value">Zero</div>
+                                <div class="result-label">Downtime</div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="case-study" data-category="digital">
+                    <div class="case-study-image" style="background: linear-gradient(135deg, #FF0000, #FF4444);">
+                        <i class="fab fa-youtube"></i>
+                    </div>
+                    <div class="case-study-content">
+                        <div class="case-study-meta">
+                            <span class="meta-tag">YouTube Growth</span>
+                            <span class="meta-tag">EdTech</span>
+                            <span class="meta-tag">Content Strategy</span>
+                        </div>
+                        <h3>EdTech Channel: 0 to 250K Subscribers</h3>
+                        <p>Developed and executed complete YouTube automation strategy including content planning, SEO optimization, thumbnail design, and community management for an education startup.</p>
+                        <div class="case-study-results">
+                            <div class="result-item">
+                                <div class="result-value">250K</div>
+                                <div class="result-label">Subscribers</div>
+                            </div>
+                            <div class="result-item">
+                                <div class="result-value">15M+</div>
+                                <div class="result-label">Total Views</div>
+                            </div>
+                            <div class="result-item">
+                                <div class="result-value">18%</div>
+                                <div class="result-label">CTR</div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="case-study" data-category="media">
+                    <div class="case-study-image" style="background: linear-gradient(135deg, var(--orange), #FF8C42);">
+                        <i class="fas fa-film"></i>
+                    </div>
+                    <div class="case-study-content">
+                        <div class="case-study-meta">
+                            <span class="meta-tag">Video Production</span>
+                            <span class="meta-tag">SaaS</span>
+                            <span class="meta-tag">Animation</span>
+                        </div>
+                        <h3>SaaS Product Demo Series</h3>
+                        <p>Produced 12-episode animated explainer series for a B2B SaaS platform, translating complex features into clear, engaging narratives for technical and non-technical audiences.</p>
+                        <div class="case-study-results">
+                            <div class="result-item">
+                                <div class="result-value">40%</div>
+                                <div class="result-label">Trial Conversion</div>
+                            </div>
+                            <div class="result-item">
+                                <div class="result-value">12</div>
+                                <div class="result-label">Episodes</div>
+                            </div>
+                            <div class="result-item">
+                                <div class="result-value">95%</div>
+                                <div class="result-label">Completion Rate</div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="case-study" data-category="ai">
+                    <div class="case-study-image" style="background: linear-gradient(135deg, var(--primary-blue), var(--cyan));">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <div class="case-study-content">
+                        <div class="case-study-meta">
+                            <span class="meta-tag">AI Chatbot</span>
+                            <span class="meta-tag">E-commerce</span>
+                            <span class="meta-tag">Multi-language</span>
+                        </div>
+                        <h3>Multilingual Customer Support AI</h3>
+                        <p>Deployed conversational AI agent handling 60% of customer inquiries across 8 languages for a global e-commerce platform, with seamless human handoff for complex issues.</p>
+                        <div class="case-study-results">
+                            <div class="result-item">
+                                <div class="result-value">60%</div>
+                                <div class="result-label">Auto-Resolved</div>
+                            </div>
+                            <div class="result-item">
+                                <div class="result-value">8</div>
+                                <div class="result-label">Languages</div>
+                            </div>
+                            <div class="result-item">
+                                <div class="result-value">4.8/5</div>
+                                <div class="result-label">CSAT Score</div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="case-study" data-category="creative">
+                    <div class="case-study-image" style="background: linear-gradient(135deg, var(--cyan), var(--primary-blue));">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <div class="case-study-content">
+                        <div class="case-study-meta">
+                            <span class="meta-tag">Brand Identity</span>
+                            <span class="meta-tag">HealthTech</span>
+                            <span class="meta-tag">Series A</span>
+                        </div>
+                        <h3>HealthTech Startup Rebrand</h3>
+                        <p>Complete brand identity overhaul including logo system, color palette, typography, marketing collateral, pitch deck, and website design for a Series A healthcare technology company.</p>
+                        <div class="case-study-results">
+                            <div class="result-item">
+                                <div class="result-value">$12M</div>
+                                <div class="result-label">Series A Raised</div>
+                            </div>
+                            <div class="result-item">
+                                <div class="result-value">3</div>
+                                <div class="result-label">Design Awards</div>
+                            </div>
+                            <div class="result-item">
+                                <div class="result-value">100%</div>
+                                <div class="result-label">Client Satisfaction</div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="background: rgba(255,255,255,0.02); text-align: center;">
+        <div class="container">
+            <h2>Ready to Be Our Next Success Story?</h2>
+            <p style="color: var(--silver); font-size: 1.2rem; margin: 1.5rem 0 2rem; max-width: 600px; margin-left: auto; margin-right: auto;">
+                Join 50+ clients across 15+ countries who've transformed their business with QEVRITHON.
+            </p>
+            <a href="contact.html" class="btn">Start Your Project</a>
+        </div>
+    </section>
+    <footer>
+        <div class="container">
+            <div class="footer-logo" style="font-weight:700; font-size:1.25rem; margin-bottom:1rem;">QEV<span style="color: var(--cyan);">RITHON</span> TECHNOLOGIES</div>
+            <p style="color: var(--silver); margin-bottom:0.5rem;">Imagine. Innovate. Inspire.</p>
+            <p style="color: var(--silver); margin-bottom:1.5rem;">One Vision. Multiple Industries. Infinite Possibilities.</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="services.html">Services</a>
+                <a href="portfolio.html">Portfolio</a>
+                <a href="careers.html">Careers</a>
+                <a href="contact.html">Contact</a>
+            </div>
+                        <div class="footer-social" style="margin-top: 1.5rem; display: flex; gap: 1rem; justify-content: center;">
+                <a href="https://linkedin.com/company/qevrithontechnologies" target="_blank" rel="noopener" aria-label="LinkedIn" style="color: var(--silver); font-size: 1.25rem; transition: color 0.2s;"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://youtube.com/@qevrithontechnologies" target="_blank" rel="noopener" aria-label="YouTube" style="color: var(--silver); font-size: 1.25rem; transition: color 0.2s;"><i class="fab fa-youtube"></i></a>
+                <a href="https://instagram.com/qevrithontechnologies" target="_blank" rel="noopener" aria-label="Instagram" style="color: var(--silver); font-size: 1.25rem; transition: color 0.2s;"><i class="fab fa-instagram"></i></a>
+                <a href="https://x.com/qevrithontech" target="_blank" rel="noopener" aria-label="Twitter" style="color: var(--silver); font-size: 1.25rem; transition: color 0.2s;"><i class="fab fa-x-twitter"></i></a>
+                <a href="https://threads.net/@qevrithontechnologies" target="_blank" rel="noopener" aria-label="Threads" style="color: var(--silver); font-size: 1.25rem; transition: color 0.2s;"><i class="fab fa-threads"></i></a>
+                <a href="https://pinterest.com/qevrithontechnologies" target="_blank" rel="noopener" aria-label="Pinterest" style="color: var(--silver); font-size: 1.25rem; transition: color 0.2s;"><i class="fab fa-pinterest"></i></a>
+            </div>
+            <p class="copyright">&copy; 2026 QEVRITHON TECHNOLOGIES. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

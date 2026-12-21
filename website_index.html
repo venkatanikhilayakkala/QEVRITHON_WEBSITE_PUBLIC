@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QEVRITHON TECHNOLOGIES - Imagine. Innovate. Inspire.</title>
+    <meta name="description" content="QEVRITHON TECHNOLOGIES - All-in-One Technology, AI, Digital, Media and Creative Services Company. We transform businesses through technology-powered innovation. One partner for all your AI, technology, digital, and creative needs.">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --silver: #C0C0C0;
+            --electric-blue: #007BFF;
+            --cyan: #00FFFF;
+            --midnight-navy: #000080;
+            --dark: #1a1a2e;
+            --light: #ffffff;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Open Sans', sans-serif;
+            color: var(--dark);
+            line-height: 1.6;
+            background-color: var(--light);
+        }
+        header {
+            background: linear-gradient(135deg, var(--midnight-navy) 0%, var(--electric-blue) 100%);
+            color: var(--light);
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+        .logo-symbol {
+            width: 40px;
+            height: 40px;
+            background: var(--cyan);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+        .logo-symbol::before, .logo-symbol::after {
+            content: '';
+            position: absolute;
+            width: 8px;
+            height: 8px;
+            background: var(--silver);
+            border-radius: 50%;
+        }
+        .logo-symbol::before { top: 8px; left: 8px; }
+        .logo-symbol::after { bottom: 8px; right: 8px; }
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 2rem;
+        }
+        nav a {
+            color: var(--light);
+            text-decoration: none;
+            font-weight: 600;
+            transition: opacity 0.3s;
+        }
+        nav a:hover { opacity: 0.8; }
+        .tagline {
+            text-align: center;
+            padding: 3rem 1rem;
+            background: linear-gradient(135deg, var(--silver) 0%, var(--cyan) 100%);
+            color: var(--dark);
+        }
+        .tagline h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        .tagline p { font-size: 1.2rem; color: var(--midnight-navy); }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            padding: 3rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .service-card {
+            background: var(--light);
+            border-radius: 10px;
+            padding: 2rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(0,0,0,0.15);
+        }
+        .service-card h3 {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--electric-blue);
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .service-card p { color: #555; }
+        .cta-section {
+            background: var(--dark);
+            color: var(--light);
+            text-align: center;
+            padding: 3rem 1rem;
+        }
+        .cta-section h2 {
+            font-family: 'Montserrat', sans-serif;
+            margin-bottom: 1rem;
+        }
+        .cta-section p { margin-bottom: 2rem; }
+        .btn {
+            display: inline-block;
+            background: var(--cyan);
+            color: var(--dark);
+            padding: 0.8rem 2rem;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background 0.3s;
+        }
+        .btn:hover { background: var(--electric-blue); color: var(--light); }
+        footer {
+            background: var(--dark);
+            color: var(--silver);
+            text-align: center;
+            padding: 2rem;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <div class="logo-symbol"></div>
+            <span>QEVRITHON <strong>TECHNOLOGIES</strong></span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Our Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="tagline">
+        <h1>Imagine. Innovate. Inspire.</h1>
+        <p>One Vision. Multiple Industries. Infinite Possibilities.</p>
+    </section>
+
+    <section class="services-grid">
+        <div class="service-card">
+            <h3>AI & Automation</h3>
+            <p>AI Agent Development, Intelligent Workflow Automation, and Business Process Optimization through cutting-edge AI solutions.</p>
+        </div>
+        <div class="service-card">
+            <h3>Technology Solutions</h3>
+            <p>Software Development, SAP ABAP, Web Applications, and comprehensive IT consulting services.</p>
+        </div>
+        <div class="service-card">
+            <h3>Digital Marketing</h3>
+            <p>Social Media Management, YouTube & Instagram Automation, and Growth Strategies for global business expansion.</p>
+        </div>
+        <div class="service-card">
+            <h3>Media & Creative</h3>
+            <p>Video Production, Content Creation, Graphic Design, and Custom Music Production for compelling brand storytelling.</p>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <h2>Ready to Transform Your Business?</h2>
+        <p>Contact us today for a free consultation and discover how QEVRITHON TECHNOLOGIES can elevate your business to the next level.</p>
+        <a href="contact.html" class="btn">Get Started</a>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 QEVRITHON TECHNOLOGIES. All rights reserved.</p>
+        <p>Founder: Yakkala Venkata Nikhila | tagline: "Imagine. Innovate. Inspire."</p>
+    </footer>
+</body>
+</html>

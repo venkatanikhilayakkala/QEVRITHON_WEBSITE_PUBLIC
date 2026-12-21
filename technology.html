@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Technology Solutions - QEVRITHON TECHNOLOGIES</title>
+        <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="manifest" href="site.webmanifest">
+    <meta name="description" content="QEVRITHON TECHNOLOGY - Custom software development, SAP ABAP, web & mobile applications, cloud infrastructure, and IT consulting services.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-blue: #00BFFF;
+            --cyan: #00FFFF;
+            --silver: #C0C0C0;
+            --navy: #000033;
+            --white: #FFFFFF;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, var(--navy) 0%, #111 100%);
+            color: var(--white);
+            line-height: 1.6;
+        }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 2rem; }
+        header {
+            position: fixed;
+            top: 0; left: 0; right: 0;
+            background: rgba(0,0,0,0.5);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            padding: 1rem 0;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+        nav { display: flex; justify-content: space-between; align-items: center; }
+        .logo { display: flex; align-items: center; gap: 0.5rem; text-decoration: none; }
+        .logo-symbol {
+            width: 40px; height: 40px;
+            background: linear-gradient(135deg, var(--primary-blue), var(--cyan));
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            color: var(--navy);
+        }
+        .logo-text { font-weight: 700; font-size: 1.25rem; }
+        .logo-text span { color: var(--cyan); }
+        .nav-links { display: flex; gap: 2rem; }
+        .nav-links a { color: var(--white); text-decoration: none; transition: color 0.3s; }
+        .nav-links a:hover { color: var(--primary-blue); }
+        .btn {
+            display: inline-block;
+            padding: 0.75rem 1.5rem;
+            background: linear-gradient(135deg, var(--primary-blue), var(--cyan));
+            color: var(--navy);
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: 600;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .btn:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(0,191,255,0.3); }
+        .page-header { padding: 120px 0 4rem; text-align: center; }
+        .page-title { font-size: 3rem; margin-bottom: 1rem; color: var(--white); }
+        .page-subtitle { color: var(--silver); font-size: 1.3rem; }
+        .section { padding: 6rem 0; }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        .service-card {
+            background: rgba(255,255,255,0.05);
+            border-radius: 16px;
+            padding: 2rem;
+            border: 1px solid rgba(255,255,255,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        }
+        .service-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        .service-card h3 { color: var(--primary-blue); margin-bottom: 1rem; font-size: 1.25rem; }
+        .service-card p { color: var(--silver); margin-bottom: 1.5rem; }
+        .service-card ul { list-style: none; }
+        .service-card li { padding-left: 1.5rem; margin-bottom: 0.5rem; position: relative; color: var(--silver); }
+        .service-card li::before { content: "✓"; position: absolute; left: 0; color: var(--cyan); }
+        .tech-stack { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.5rem; }
+        .tech-tag {
+            background: rgba(0,191,255,0.2);
+            color: var(--primary-blue);
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+        .engagement-models {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        .model-card {
+            background: linear-gradient(135deg, rgba(0,191,255,0.1), rgba(0,255,255,0.1));
+            border: 1px solid rgba(0,191,255,0.3);
+            border-radius: 16px;
+            padding: 2rem;
+        }
+        .model-card h4 { color: var(--cyan); margin-bottom: 1rem; }
+        .model-card ul { list-style: none; }
+        .model-card li { padding-left: 1.5rem; margin-bottom: 0.5rem; position: relative; color: var(--silver); }
+        .model-card li::before { content: "→"; position: absolute; left: 0; color: var(--primary-blue); }
+        footer { background: var(--navy); padding: 3rem 0 1.5rem; text-align: center; }
+        .copyright { color: var(--silver); font-size: 0.9rem; }
+    </style>
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-QEVRITHON1"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-QEVRITHON1');
+    </script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">
+                    <div class="logo-symbol">Q</div>
+                    <span class="logo-text">QEV<span style="color: var(--cyan);">RITHON</span> TECH</span>
+                </a>
+                <div class="nav-links">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="services.html">Services</a>
+                    <a href="technology.html" style="color: var(--primary-blue);">Technology</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Technology Solutions</h1>
+            <p class="page-subtitle">Custom software, enterprise systems, and cloud infrastructure built for scale</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="section-title" style="text-align: left; margin-bottom: 3rem;">
+                <h2>Our Technology Expertise</h2>
+                <p>Full-stack development and enterprise solutions delivered globally</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon" style="color: var(--primary-blue);">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Custom Software Development</h3>
+                    <p>End-to-end application development tailored to your business requirements</p>
+                    <ul>
+                        <li>Web applications (React, Vue, Angular, Next.js)</li>
+                        <li>Mobile apps (React Native, Flutter, Native iOS/Android)</li>
+                        <li>Backend systems (Node.js, Python, Go, Java)</li>
+                        <li>API development and integration (REST, GraphQL, gRPC)</li>
+                        <li>Database design and optimization</li>
+                        <li>Legacy system modernization</li>
+                    </ul>
+                    <div class="tech-stack">
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">Node.js</span>
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">PostgreSQL</span>
+                        <span class="tech-tag">MongoDB</span>
+                        <span class="tech-tag">TypeScript</span>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon" style="color: var(--cyan);">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>SAP ABAP & Enterprise Solutions</h3>
+                    <p>Deep SAP expertise for customization, integration, and optimization</p>
+                    <ul>
+                        <li>ABAP development and customization</li>
+                        <li>S/4HANA migration and implementation</li>
+                        <li>SAP Workflow and Business Process automation</li>
+                        <li>Fiori/UI5 application development</li>
+                        <li>OData services and API integration</li>
+                        <li>SAP BTP (Business Technology Platform)</li>
+                    </ul>
+                    <div class="tech-stack">
+                        <span class="tech-tag">ABAP</span>
+                        <span class="tech-tag">S/4HANA</span>
+                        <span class="tech-tag">Fiori</span>
+                        <span class="tech-tag">SAP BTP</span>
+                        <span class="tech-tag">OData</span>
+                        <span class="tech-tag">CDS Views</span>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon" style="color: #FF6B35;">
+                        <i class="fas fa-cloud"></i>
+                    </div>
+                    <h3>Cloud Infrastructure & DevOps</h3>
+                    <p>Scalable, secure cloud architecture with automated deployment pipelines</p>
+                    <ul>
+                        <li>Cloud architecture design (AWS, Azure, GCP)</li>
+                        <li>Infrastructure as Code (Terraform, CloudFormation)</li>
+                        <li>CI/CD pipeline implementation</li>
+                        <li>Container orchestration (Kubernetes, ECS)</li>
+                        <li>Monitoring, logging, and observability</li>
+                        <li>Cost optimization and governance</li>
+                    </ul>
+                    <div class="tech-stack">
+                        <span class="tech-tag">AWS</span>
+                        <span class="tech-tag">Azure</span>
+                        <span class="tech-tag">Terraform</span>
+                        <span class="tech-tag">Kubernetes</span>
+                        <span class="tech-tag">Docker</span>
+                        <span class="tech-tag">GitLab CI</span>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon" style="color: var(--silver);">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>IT Consulting & Strategy</h3>
+                    <p>Strategic technology guidance from architecture to vendor selection</p>
+                    <ul>
+                        <li>Technology roadmap and strategy</li>
+                        <li>System architecture review and design</li>
+                        <li>Vendor evaluation and selection</li>
+                        <li>Cybersecurity assessment and compliance</li>
+                        <li>Technical due diligence</li>
+                        <li>Team augmentation and mentoring</li>
+                    </ul>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Architecture</span>
+                        <span class="tech-tag">Security</span>
+                        <span class="tech-tag">Compliance</span>
+                        <span class="tech-tag">Strategy</span>
+                        <span class="tech-tag">Mentoring</span>
+                        <span class="tech-tag">Audit</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="background: rgba(255,255,255,0.02);">
+        <div class="container">
+            <div class="section-title">
+                <h2>Engagement Models</h2>
+                <p>Flexible partnership structures to match your needs and budget</p>
+            </div>
+            <div class="engagement-models">
+                <div class="model-card">
+                    <h4>Project-Based</h4>
+                    <p style="color: var(--silver); margin-bottom: 1rem;">Fixed scope, fixed price for well-defined deliverables</p>
+                    <ul>
+                        <li>Clear requirements and timeline</li>
+                        <li>Milestone-based payments</li>
+                        <li>Defined deliverables and acceptance criteria</li>
+                        <li>Best for: MVPs, specific features, migrations</li>
+                    </ul>
+                </div>
+                <div class="model-card">
+                    <h4>Dedicated Team</h4>
+                    <p style="color: var(--silver); margin-bottom: 1rem;">Full-time developers integrated with your organization</p>
+                    <ul>
+                        <li>Team works exclusively on your projects</li>
+                        <li>Direct communication and management</li>
+                        <li>Monthly retainer pricing</li>
+                        <li>Best for: Long-term product development</li>
+                    </ul>
+                </div>
+                <div class="model-card">
+                    <h4>Staff Augmentation</h4>
+                    <p style="color: var(--silver); margin-bottom: 1rem;">Skilled professionals joining your existing team</p>
+                    <ul>
+                        <li>Flexible scaling up/down</li>
+                        <li>Hourly or monthly rates</li>
+                        <li>You manage, we handle HR/admin</li>
+                        <li>Best for: Capacity gaps, specialized skills</li>
+                    </ul>
+                </div>
+                <div class="model-card">
+                    <h4>Maintenance & Support</h4>
+                    <p style="color: var(--silver); margin-bottom: 1rem;">Ongoing application maintenance and evolution</p>
+                    <ul>
+                        <li>24/7 monitoring and incident response</li>
+                        <li>Regular updates and security patches</li>
+                        <li>Performance optimization</li>
+                        <li>Best for: Production applications</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container" style="text-align: center;">
+            <h2>Build Your Technology Advantage</h2>
+            <p style="color: var(--silver); font-size: 1.2rem; margin: 1.5rem 0 2rem; max-width: 600px; margin-left: auto; margin-right: auto;">
+                From concept to production, we deliver technology solutions that scale with your business.
+            </p>
+            <a href="contact.html" class="btn">Discuss Your Project</a>
+        </div>
+    </section>
+    <footer>
+        <div class="container">
+            <div class="footer-logo" style="font-weight:700; font-size:1.25rem; margin-bottom:1rem;">QEV<span style="color: var(--cyan);">RITHON</span> TECHNOLOGIES</div>
+            <p style="color: var(--silver); margin-bottom:0.5rem;">Imagine. Innovate. Inspire.</p>
+            <p style="color: var(--silver); margin-bottom:1.5rem;">One Vision. Multiple Industries. Infinite Possibilities.</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="services.html">Services</a>
+                <a href="portfolio.html">Portfolio</a>
+                <a href="careers.html">Careers</a>
+                <a href="contact.html">Contact</a>
+            </div>
+                        <div class="footer-social" style="margin-top: 1.5rem; display: flex; gap: 1rem; justify-content: center;">
+                <a href="https://linkedin.com/company/qevrithontechnologies" target="_blank" rel="noopener" aria-label="LinkedIn" style="color: var(--silver); font-size: 1.25rem; transition: color 0.2s;"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://youtube.com/@qevrithontechnologies" target="_blank" rel="noopener" aria-label="YouTube" style="color: var(--silver); font-size: 1.25rem; transition: color 0.2s;"><i class="fab fa-youtube"></i></a>
+                <a href="https://instagram.com/qevrithontechnologies" target="_blank" rel="noopener" aria-label="Instagram" style="color: var(--silver); font-size: 1.25rem; transition: color 0.2s;"><i class="fab fa-instagram"></i></a>
+                <a href="https://x.com/qevrithontech" target="_blank" rel="noopener" aria-label="Twitter" style="color: var(--silver); font-size: 1.25rem; transition: color 0.2s;"><i class="fab fa-x-twitter"></i></a>
+                <a href="https://threads.net/@qevrithontechnologies" target="_blank" rel="noopener" aria-label="Threads" style="color: var(--silver); font-size: 1.25rem; transition: color 0.2s;"><i class="fab fa-threads"></i></a>
+                <a href="https://pinterest.com/qevrithontechnologies" target="_blank" rel="noopener" aria-label="Pinterest" style="color: var(--silver); font-size: 1.25rem; transition: color 0.2s;"><i class="fab fa-pinterest"></i></a>
+            </div>
+            <p class="copyright">&copy; 2026 QEVRITHON TECHNOLOGIES. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

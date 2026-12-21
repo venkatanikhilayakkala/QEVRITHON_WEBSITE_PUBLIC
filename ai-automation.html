@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI & Automation - QEVRITHON TECHNOLOGIES</title>
+        <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="manifest" href="site.webmanifest">
+    <meta name="description" content="QEVRITHON AI - Intelligent automation solutions including AI agent development, orchestration, workflow automation, and AI integration consulting.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-blue: #00BFFF;
+            --cyan: #00FFFF;
+            --silver: #C0C0C0;
+            --navy: #000033;
+            --white: #FFFFFF;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, var(--navy) 0%, #111 100%);
+            color: var(--white);
+            line-height: 1.6;
+        }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 2rem; }
+        header {
+            position: fixed;
+            top: 0; left: 0; right: 0;
+            background: rgba(0,0,0,0.5);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            padding: 1rem 0;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+        nav { display: flex; justify-content: space-between; align-items: center; }
+        .logo { display: flex; align-items: center; gap: 0.5rem; text-decoration: none; }
+        .logo-symbol {
+            width: 40px; height: 40px;
+            background: linear-gradient(135deg, var(--primary-blue), var(--cyan));
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            color: var(--navy);
+        }
+        .logo-text { font-weight: 700; font-size: 1.25rem; }
+        .logo-text span { color: var(--cyan); }
+        .nav-links { display: flex; gap: 2rem; }
+        .nav-links a { color: var(--white); text-decoration: none; transition: color 0.3s; }
+        .nav-links a:hover { color: var(--primary-blue); }
+        .btn {
+            display: inline-block;
+            padding: 0.75rem 1.5rem;
+            background: linear-gradient(135deg, var(--primary-blue), var(--cyan));
+            color: var(--navy);
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: 600;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .btn:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(0,191,255,0.3); }
+        .btn-outline {
+            background: transparent;
+            border: 2px solid var(--primary-blue);
+            color: var(--primary-blue);
+        }
+        .btn-outline:hover { background: var(--primary-blue); color: var(--navy); }
+        .page-header { padding: 120px 0 4rem; text-align: center; }
+        .page-title { font-size: 3rem; margin-bottom: 1rem; color: var(--white); }
+        .page-subtitle { color: var(--silver); font-size: 1.3rem; }
+        .section { padding: 6rem 0; }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        .service-card {
+            background: rgba(255,255,255,0.05);
+            border-radius: 16px;
+            padding: 2rem;
+            border: 1px solid rgba(255,255,255,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        }
+        .service-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        .service-card h3 { color: var(--primary-blue); margin-bottom: 1rem; font-size: 1.25rem; }
+        .service-card p { color: var(--silver); margin-bottom: 1.5rem; }
+        .service-card ul { list-style: none; }
+        .service-card li { padding-left: 1.5rem; margin-bottom: 0.5rem; position: relative; color: var(--silver); }
+        .service-card li::before { content: "✓"; position: absolute; left: 0; color: var(--cyan); }
+        .tech-stack { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.5rem; }
+        .tech-tag {
+            background: rgba(0,191,255,0.2);
+            color: var(--primary-blue);
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+        .process-steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        .step {
+            text-align: center;
+            padding: 2rem;
+            position: relative;
+        }
+        .step-number {
+            width: 60px; height: 60px;
+            background: linear-gradient(135deg, var(--primary-blue), var(--cyan));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--navy);
+            margin: 0 auto 1rem;
+        }
+        .step h4 { color: var(--white); margin-bottom: 0.5rem; }
+        .step p { color: var(--silver); font-size: 0.9rem; }
+        .stats-row {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2rem;
+            margin: 4rem 0;
+            text-align: center;
+        }
+        .stat { padding: 1.5rem; }
+        .stat-number { font-size: 3rem; font-weight: 800; color: var(--cyan); }
+        .stat-label { color: var(--silver); font-size: 1rem; }
+        footer { background: var(--navy); padding: 3rem 0 1.5rem; text-align: center; }
+        .copyright { color: var(--silver); font-size: 0.9rem; }
+        @media (max-width: 768px) {
+            .stats-row { grid-template-columns: repeat(2, 1fr); }
+            .stat-number { font-size: 2rem; }
+        }
+    </style>
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-QEVRITHON1"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-QEVRITHON1');
+    </script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">
+                    <div class="logo-symbol">Q</div>
+                    <span class="logo-text">QEV<span style="color: var(--cyan);">RITHON</span> TECH</span>
+                </a>
+                <div class="nav-links">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="services.html">Services</a>
+                    <a href="ai-automation.html" style="color: var(--primary-blue);">AI & Automation</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">AI & Automation Solutions</h1>
+            <p class="page-subtitle">Intelligent technology that learns, adapts, and drives measurable business results</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="stats-row">
+                <div class="stat">
+                    <div class="stat-number">50+</div>
+                    <div class="stat-label">AI Agents Deployed</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">90%</div>
+                    <div class="stat-label">Process Time Reduced</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">300%</div>
+                    <div class="stat-label">Average ROI</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">15+</div>
+                    <div class="stat-label">Countries Served</div>
+                </div>
+            </div>
+
+            <div class="section-title" style="text-align: left; margin-bottom: 3rem;">
+                <h2>Our AI Capabilities</h2>
+                <p>End-to-end intelligent automation from strategy to deployment</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon" style="color: var(--primary-blue);">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>AI Agent Development</h3>
+                    <p>Custom intelligent agents built for your specific business challenges</p>
+                    <ul>
+                        <li>Conversational AI agents for customer support</li>
+                        <li>Task automation agents for repetitive workflows</li>
+                        <li>Decision-making agents with ML models</li>
+                        <li>Multi-agent collaboration systems</li>
+                        <li>Custom training on your proprietary data</li>
+                        <li>Continuous learning and improvement</li>
+                    </ul>
+                    <div class="tech-stack">
+                        <span class="tech-tag">LangChain</span>
+                        <span class="tech-tag">AutoGen</span>
+                        <span class="tech-tag">CrewAI</span>
+                        <span class="tech-tag">OpenAI</span>
+                        <span class="tech-tag">Anthropic</span>
+                        <span class="tech-tag">Local LLMs</span>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon" style="color: var(--cyan);">
+                        <i class="fas fa-sitemap"></i>
+                    </div>
+                    <h3>AI Orchestration</h3>
+                    <p>Coordinating multiple AI agents and systems into unified workflows</p>
+                    <ul>
+                        <li>Multi-agent workflow orchestration</li>
+                        <li>Human-in-the-loop integration</li>
+                        <li>Event-driven automation triggers</li>
+                        <li>Real-time monitoring and analytics</li>
+                        <li>Automatic error handling and retry logic</li>
+                        <li>Scalable execution infrastructure</li>
+                    </ul>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Kubernetes</span>
+                        <span class="tech-tag">Apache Airflow</span>
+                        <span class="tech-tag">Temporal</span>
+                        <span class="tech-tag">Redis</span>
+                        <span class="tech-tag">Vector DBs</span>
+                        <span class="tech-tag">Prometheus</span>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon" style="color: #FF6B35;">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Workflow Automation</h3>
+                    <p>Transform manual processes into intelligent, self-optimizing workflows</p>
+                    <ul>
+                        <li>End-to-end process automation</li>
+                        <li>Document processing and extraction</li>
+                        <li>Data entry and validation automation</li>
+                        <li>Approval workflow optimization</li>
+                        <li>Cross-system data synchronization</li>
+                        <li>Compliance and audit trail automation</li>
+                    </ul>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Zapier</span>
+                        <span class="tech-tag">Make</span>
+                        <span class="tech-tag">n8n</span>
+                        <span class="tech-tag">Custom APIs</span>
+                        <span class="tech-tag">RPA</span>
+                        <span class="tech-tag">Webhooks</span>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon" style="color: var(--silver);">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>AI Integration & Consulting</h3>
+                    <p>Strategic guidance and technical implementation for AI adoption</p>
+                    <ul>
+                        <li>AI readiness assessment</li>
+                        <li>Use case identification and prioritization</li>
+                        <li>ROI modeling and business case development</li>
+                        <li>Architecture design and technology selection</li>
+                        <li>Implementation and change management</li>
+                        <li>Ongoing optimization and support</li>
+                    </ul>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Strategy</span>
+                        <span class="tech-tag">Architecture</span>
+                        <span class="tech-tag">MLOps</span>
+                        <span class="tech-tag">Governance</span>
+                        <span class="tech-tag">Training</span>
+                        <span class="tech-tag">Support</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="background: rgba(255,255,255,0.02);">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Implementation Process</h2>
+                <p>Proven methodology delivering results in weeks, not months</p>
+            </div>
+            <div class="process-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h4>Discover</h4>
+                    <p>Deep-dive into your processes, data, and objectives</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h4>Design</h4>
+                    <p>Architect AI solutions tailored to your needs</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h4>Develop</h4>
+                    <p>Build and train custom agents and workflows</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h4>Deploy</h4>
+                    <p>Launch with monitoring and gradual rollout</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">5</div>
+                    <h4>Optimize</h4>
+                    <p>Continuous improvement based on real results</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container" style="text-align: center;">
+            <h2>Ready to Transform with AI?</h2>
+            <p style="color: var(--silver); font-size: 1.2rem; margin: 1.5rem 0 2rem; max-width: 600px; margin-left: auto; margin-right: auto;">
+                Let's discuss how intelligent automation can drive measurable results for your business.
+            </p>
+            <a href="contact.html" class="btn">Start Your AI Journey</a>
+        </div>
+    </section>
+    <footer>
+        <div class="container">
+            <div class="footer-logo" style="font-weight:700; font-size:1.25rem; margin-bottom:1rem;">QEV<span style="color: var(--cyan);">RITHON</span> TECHNOLOGIES</div>
+            <p style="color: var(--silver); margin-bottom:0.5rem;">Imagine. Innovate. Inspire.</p>
+            <p style="color: var(--silver); margin-bottom:1.5rem;">One Vision. Multiple Industries. Infinite Possibilities.</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="services.html">Services</a>
+                <a href="portfolio.html">Portfolio</a>
+                <a href="careers.html">Careers</a>
+                <a href="contact.html">Contact</a>
+            </div>
+                        <div class="footer-social" style="margin-top: 1.5rem; display: flex; gap: 1rem; justify-content: center;">
+                <a href="https://linkedin.com/company/qevrithontechnologies" target="_blank" rel="noopener" aria-label="LinkedIn" style="color: var(--silver); font-size: 1.25rem; transition: color 0.2s;"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://youtube.com/@qevrithontechnologies" target="_blank" rel="noopener" aria-label="YouTube" style="color: var(--silver); font-size: 1.25rem; transition: color 0.2s;"><i class="fab fa-youtube"></i></a>
+                <a href="https://instagram.com/qevrithontechnologies" target="_blank" rel="noopener" aria-label="Instagram" style="color: var(--silver); font-size: 1.25rem; transition: color 0.2s;"><i class="fab fa-instagram"></i></a>
+                <a href="https://x.com/qevrithontech" target="_blank" rel="noopener" aria-label="Twitter" style="color: var(--silver); font-size: 1.25rem; transition: color 0.2s;"><i class="fab fa-x-twitter"></i></a>
+                <a href="https://threads.net/@qevrithontechnologies" target="_blank" rel="noopener" aria-label="Threads" style="color: var(--silver); font-size: 1.25rem; transition: color 0.2s;"><i class="fab fa-threads"></i></a>
+                <a href="https://pinterest.com/qevrithontechnologies" target="_blank" rel="noopener" aria-label="Pinterest" style="color: var(--silver); font-size: 1.25rem; transition: color 0.2s;"><i class="fab fa-pinterest"></i></a>
+            </div>
+            <p class="copyright">&copy; 2026 QEVRITHON TECHNOLOGIES. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Services - QEVRITHON TECHNOLOGIES</title>
+        <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="manifest" href="site.webmanifest">
+    <meta name="description" content="QEVRITHON DIGITAL - Digital marketing, social media management, YouTube & Instagram automation, SEO, and growth strategies.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-blue: #00BFFF;
+            --cyan: #00FFFF;
+            --silver: #C0C0C0;
+            --navy: #000033;
+            --white: #FFFFFF;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, var(--navy) 0%, #111 100%);
+            color: var(--white);
+            line-height: 1.6;
+        }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 2rem; }
+        header {
+            position: fixed;
+            top: 0; left: 0; right: 0;
+            background: rgba(0,0,0,0.5);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            padding: 1rem 0;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+        nav { display: flex; justify-content: space-between; align-items: center; }
+        .logo { display: flex; align-items: center; gap: 0.5rem; text-decoration: none; }
+        .logo-symbol {
+            width: 40px; height: 40px;
+            background: linear-gradient(135deg, var(--primary-blue), var(--cyan));
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            color: var(--navy);
+        }
+        .logo-text { font-weight: 700; font-size: 1.25rem; }
+        .logo-text span { color: var(--cyan); }
+        .nav-links { display: flex; gap: 2rem; }
+        .nav-links a { color: var(--white); text-decoration: none; transition: color 0.3s; }
+        .nav-links a:hover { color: var(--primary-blue); }
+        .btn {
+            display: inline-block;
+            padding: 0.75rem 1.5rem;
+            background: linear-gradient(135deg, var(--primary-blue), var(--cyan));
+            color: var(--navy);
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: 600;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .btn:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(0,191,255,0.3); }
+        .page-header { padding: 120px 0 4rem; text-align: center; }
+        .page-title { font-size: 3rem; margin-bottom: 1rem; color: var(--white); }
+        .page-subtitle { color: var(--silver); font-size: 1.3rem; }
+        .section { padding: 6rem 0; }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        .service-card {
+            background: rgba(255,255,255,0.05);
+            border-radius: 16px;
+            padding: 2rem;
+            border: 1px solid rgba(255,255,255,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        }
+        .service-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        .service-card h3 { color: var(--primary-blue); margin-bottom: 1rem; font-size: 1.25rem; }
+        .service-card p { color: var(--silver); margin-bottom: 1.5rem; }
+        .service-card ul { list-style: none; }
+        .service-card li { padding-left: 1.5rem; margin-bottom: 0.5rem; position: relative; color: var(--silver); }
+        .service-card li::before { content: "✓"; position: absolute; left: 0; color: var(--cyan); }
+        .platform-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: rgba(0,191,255,0.15);
+            color: var(--primary-blue);
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            margin: 0.25rem;
+        }
+        .results-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin-top: 3rem;
+        }
+        .result-card {
+            background: linear-gradient(135deg, rgba(0,191,255,0.1), rgba(0,255,255,0.1));
+            border: 1px solid rgba(0,191,255,0.3);
+            border-radius: 12px;
+            padding: 1.5rem;
+            text-align: center;
+        }
+        .result-number { font-size: 2.5rem; font-weight: 800; color: var(--cyan); }
+        .result-label { color: var(--silver); font-size: 0.9rem; }
+        footer { background: var(--navy); padding: 3rem 0 1.5rem; text-align: center; }
+        .copyright { color: var(--silver); font-size: 0.9rem; }
+    </style>
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-QEVRITHON1"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-QEVRITHON1');
+    </script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">
+                    <div class="logo-symbol">Q</div>
+                    <span class="logo-text">QEV<span style="color: var(--cyan);">RITHON</span> TECH</span>
+                </a>
+                <div class="nav-links">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="services.html">Services</a>
+                    <a href="digital.html" style="color: var(--primary-blue);">Digital</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Digital Growth Services</h1>
+            <p class="page-subtitle">Data-driven strategies that grow your audience, engagement, and revenue</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="section-title" style="text-align: left; margin-bottom: 3rem;">
+                <h2>Our Digital Expertise</h2>
+                <p>Comprehensive digital marketing and automation across all major platforms</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon" style="color: #FF0000;">
+                        <i class="fab fa-youtube"></i>
+                    </div>
+                    <h3>YouTube Automation & Growth</h3>
+                    <p>Build and scale your YouTube channel with automated systems</p>
+                    <ul>
+                        <li>Channel setup and brand optimization</li>
+                        <li>Content strategy and calendar planning</li>
+                        <li>Video SEO (titles, descriptions, tags, thumbnails)</li>
+                        <li>Automated publishing and scheduling</li>
+                        <li>Community management and engagement</li>
+                        <li>Analytics tracking and optimization</li>
+                    </ul>
+                    <div>
+                        <span class="platform-badge"><i class="fab fa-youtube"></i> YouTube</span>
+                        <span class="platform-badge"><i class="fas fa-chart-line"></i> Analytics</span>
+                        <span class="platform-badge"><i class="fas fa-robot"></i> Automation</span>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon" style="color: #E4405F;">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                    <h3>Instagram Automation & Growth</h3>
+                    <p>Grow your Instagram presence with intelligent automation</p>
+                    <ul>
+                        <li>Profile optimization and brand alignment</li>
+                        <li>Content creation and visual strategy</li>
+                        <li>Hashtag research and rotation strategy</li>
+                        <li>Automated engagement (likes, comments, follows)</li>
+                        <li>Story scheduling and highlights management</li>
+                        <li>Influencer collaboration management</li>
+                    </ul>
+                    <div>
+                        <span class="platform-badge"><i class="fab fa-instagram"></i> Instagram</span>
+                        <span class="platform-badge"><i class="fas fa-hashtag"></i> Hashtags</span>
+                        <span class="platform-badge"><i class="fas fa-users"></i> Community</span>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon" style="color: #1DA1F2;">
+                        <i class="fab fa-twitter"></i>
+                    </div>
+                    <h3>Social Media Management</h3>
+                    <p>Complete management across all major social platforms</p>
+                    <ul>
+                        <li>Multi-platform content strategy</li>
+                        <li>Content creation (graphics, videos, copy)</li>
+                        <li>Community management and support</li>
+                        <li>Social listening and reputation monitoring</li>
+                        <li>Paid advertising campaign management</li>
+                        <li>Monthly performance reporting</li>
+                    </ul>
+                    <div>
+                        <span class="platform-badge"><i class="fab fa-facebook"></i> Facebook</span>
+                        <span class="platform-badge"><i class="fab fa-linkedin"></i> LinkedIn</span>
+                        <span class="platform-badge"><i class="fab fa-twitter"></i> X/Twitter</span>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon" style="color: #4285F4;">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3>SEO & Content Marketing</h3>
+                    <p>Dominate search results with strategic content and technical SEO</p>
+                    <ul>
+                        <li>Technical SEO audit and optimization</li>
+                        <li>Keyword research and content strategy</li>
+                        <li>Blog and article creation (SEO-optimized)</li>
+                        <li>Link building and authority development</li>
+                        <li>Local SEO and Google Business optimization</li>
+                        <li>Content repurposing across channels</li>
+                    </ul>
+                    <div>
+                        <span class="platform-badge"><i class="fas fa-globe"></i> Google</span>
+                        <span class="platform-badge"><i class="fas fa-pen"></i> Content</span>
+                        <span class="platform-badge"><i class="fas fa-link"></i> Backlinks</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="background: rgba(255,255,255,0.02);">
+        <div class="container">
+            <div class="section-title">
+                <h2>Typical Results</h2>
+                <p>Measurable outcomes our clients achieve within 3-6 months</p>
+            </div>
+            <div class="results-grid">
+                <div class="result-card">
+                    <div class="result-number">3-5x</div>
+                    <div class="result-label">Organic Traffic Growth</div>
+                </div>
+                <div class="result-card">
+                    <div class="result-number">200%+</div>
+                    <div class="result-label">Social Engagement Increase</div>
+                </div>
+                <div class="result-card">
+                    <div class="result-number">50%+</div>
+                    <div class="result-label">Lead Cost Reduction</div>
+                </div>
+                <div class="result-card">
+                    <div class="result-number">10K+</div>
+                    <div class="result-label">New Followers/Month</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container" style="text-align: center;">
+            <h2>Accelerate Your Digital Growth</h2>
+            <p style="color: var(--silver); font-size: 1.2rem; margin: 1.5rem 0 2rem; max-width: 600px; margin-left: auto; margin-right: auto;">
+                Let's build a digital presence that converts visitors into loyal customers.
+            </p>
+            <a href="contact.html" class="btn">Grow Your Brand</a>
+        </div>
+    </section>
+    <footer>
+        <div class="container">
+            <div class="footer-logo" style="font-weight:700; font-size:1.25rem; margin-bottom:1rem;">QEV<span style="color: var(--cyan);">RITHON</span> TECHNOLOGIES</div>
+            <p style="color: var(--silver); margin-bottom:0.5rem;">Imagine. Innovate. Inspire.</p>
+            <p style="color: var(--silver); margin-bottom:1.5rem;">One Vision. Multiple Industries. Infinite Possibilities.</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="services.html">Services</a>
+                <a href="portfolio.html">Portfolio</a>
+                <a href="careers.html">Careers</a>
+                <a href="contact.html">Contact</a>
+            </div>
+                        <div class="footer-social" style="margin-top: 1.5rem; display: flex; gap: 1rem; justify-content: center;">
+                <a href="https://linkedin.com/company/qevrithontechnologies" target="_blank" rel="noopener" aria-label="LinkedIn" style="color: var(--silver); font-size: 1.25rem; transition: color 0.2s;"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://youtube.com/@qevrithontechnologies" target="_blank" rel="noopener" aria-label="YouTube" style="color: var(--silver); font-size: 1.25rem; transition: color 0.2s;"><i class="fab fa-youtube"></i></a>
+                <a href="https://instagram.com/qevrithontechnologies" target="_blank" rel="noopener" aria-label="Instagram" style="color: var(--silver); font-size: 1.25rem; transition: color 0.2s;"><i class="fab fa-instagram"></i></a>
+                <a href="https://x.com/qevrithontech" target="_blank" rel="noopener" aria-label="Twitter" style="color: var(--silver); font-size: 1.25rem; transition: color 0.2s;"><i class="fab fa-x-twitter"></i></a>
+                <a href="https://threads.net/@qevrithontechnologies" target="_blank" rel="noopener" aria-label="Threads" style="color: var(--silver); font-size: 1.25rem; transition: color 0.2s;"><i class="fab fa-threads"></i></a>
+                <a href="https://pinterest.com/qevrithontechnologies" target="_blank" rel="noopener" aria-label="Pinterest" style="color: var(--silver); font-size: 1.25rem; transition: color 0.2s;"><i class="fab fa-pinterest"></i></a>
+            </div>
+            <p class="copyright">&copy; 2026 QEVRITHON TECHNOLOGIES. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

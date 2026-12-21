@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <!-- QEVRITHON TECHNOLOGIES Logo -->
+  <!-- Color palette: Silver (#C0C0C0), Electric Blue (#007BFF), Cyan (#00FFFF), Midnight Navy (#000033) -->
+
+  <!-- Background - Clean white -->
+  <rect width="512" height="512" fill="white"/>
+
+  <!-- Outer circle - Midnight Navy -->
+  <circle cx="256" cy="256" r="200" fill="#000033"/>
+
+  <!-- Inner ring - Electric Blue -->
+  <circle cx="256" cy="256" r="140" fill="#007BFF"/>
+
+  <!-- Q Symbol - Silver with neural network connections -->
+  <!-- Main Q stem -->
+  <path d="M256 116 L256 396" stroke="#C0C0C0" stroke-width="26" stroke-linecap="round"/>
+
+  <!-- Q bowl - electric blue gradient fill -->
+  <path d="M376 116 C446 116 446 396 376 396 C306 396 306 116 376 116" fill="#007BFF" stroke="#C0C0C0" stroke-width="12"/>
+
+  <!-- Internal geometric pattern - Neural network -->
+  <!-- Vertical connection in bowl -->
+  <circle cx="326" cy="256" r="30" fill="transparent" stroke="#00FFFF" stroke-width="8"/>
+
+  <!-- Horizontal connection -->
+  <circle cx="256" cy="226" r="22" fill="transparent" stroke="#00FFFF" stroke-width="6"/>
+
+  <!-- Cross connection -->
+  <circle cx="326" cy="226" r="18" fill="transparent" stroke="#C0C0C0" stroke-width="5"/>
+
+  <!-- Additional neural nodes -->
+  <circle cx="256" cy="156" r="14" fill="#00FFFF" opacity="0.8"/>
+  <circle cx="256" cy="356" r="14" fill="#00FFFF" opacity="0.8"/>
+
+  <!-- Central core indicator -->
+  <circle cx="256" cy="256" r="20" fill="none" stroke="#00FFFF" stroke-width="4"/>
+  <circle cx="256" cy="256" r="8" fill="#00FFFF"/>
+
+  <!-- Geometric accent lines -->
+  <line x1="256" y1="116" x2="326" y2="156" stroke="#C0C0C0" stroke-width="3" stroke-dasharray="8,4"/>
+  <line x1="256" y1="396" x2="326" y2="356" stroke="#C0C0C0" stroke-width="3" stroke-dasharray="8,4"/>
+
+  <!-- QEVRITHON text -->
+  <text x="256" y="480" font-family="Inter, Poppins, sans-serif" font-size="48" font-weight="800" fill="#000033" text-anchor="middle" letter-spacing="4">QEVRITHON</text>
+  <text x="256" y="530" font-family="Inter, Poppins, sans-serif" font-size="28" font-weight="400" fill="#007BFF" text-anchor="middle" letter-spacing="2">TECHNOLOGIES</text>
+
+  <!-- Tagline -->
+  <text x="256" y="565" font-family="Inter, Poppins, sans-serif" font-size="20" font-weight="300" fill="#666666" text-anchor="middle">Imagine. Innovate. Inspire.</text>
+</svg>
